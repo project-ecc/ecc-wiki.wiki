@@ -8,7 +8,7 @@ If you want to be as safe as possible, no. The exchange can be hacked or go down
 In ECC's own wallet. Guide [here](https://github.com/project-ecc/Lynx/wiki/Installation) on how to install it.
 
 # How can I get the coins out of the exchange?
-After you install the wallet an address will be generated for you. Go to the `receive` panel in the sidebar, click the address, which the wallet will copy to your clipboard. If you have multiple ones, then select whichever you want. You have control over all the addresses that show up in that table. Go to [this](https://www.coinexchange.io/balances) page, select `actions-> withdrawal ECC`, enter the amount, your address and your password. You don't need to be synced to the blockchain to receive coins, your coins will be displayed in your balance after you are synced.
+After you [install](https://github.com/project-ecc/ECC-Wiki/wiki/Installation)the wallet an address will be generated for you. Go to the `receive` panel in the sidebar, click the address, which the wallet will copy to your clipboard. If you have multiple ones, then select whichever you want. You have control over all the addresses that show up in that table. Go to [this](https://www.coinexchange.io/balances) page, select `actions-> withdrawal ECC`, enter the amount, your address and your password. You don't need to be synced to the blockchain to receive coins, your coins will be displayed in your balance after you are synced.
 
 # What do I need to do to see the ECC I transferred off the exchange?
 You need to be in sync with the blockchain. If Lynx shows you are 100% synced then your ECC will show up in your balance automatically.
