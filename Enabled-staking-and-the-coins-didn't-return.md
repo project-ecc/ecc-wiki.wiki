@@ -7,7 +7,7 @@ This is an issue that has already been fixed but the update has not yet been rel
 ***
 On Windows:
 
-`C:\Users\<USER>\AppData\Roaming\eccoin`
+`C:\Users\<USER>\AppData\Roaming\eccoin` or `%APPDATA%\eccoin`
 
 ***
 
