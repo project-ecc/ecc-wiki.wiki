@@ -1,8 +1,8 @@
 Start by downloading the wallet using the links below. If you don't know what your operative system version is then please click [here](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64) if you are on Windows and [here](https://www.howtogeek.com/206240/how-to-tell-what-distro-and-version-of-linux-you-are-running/) if you are on Linux to learn how do check it. If after reading the article you still don't know what version to download, then download the 32 Bit version.
 
-[Windows 32 Bit](https://ecc.network/downloads/Lynx-Installer-0.1.5-win32.exe) | [Windows 64 Bit](https://ecc.network/downloads/Lynx-Installer-0.1.5-win64.exe)
+[Windows 32 Bit](https://ecc.network/downloads/Lynx-Installer-0.1.7-win32.exe) | [Windows 64 Bit](https://ecc.network/downloads/Lynx-Installer-0.1.7-win64.exe)
 
-[Linux 32 Bit](https://ecc.network/downloads/Lynx-Installer-0.1.5-lin32.AppImage) | [Linux 64 Bit](https://ecc.network/downloads/Lynx-Installer-0.1.5-lin64.AppImage)
+[Linux 32 Bit](https://ecc.network/downloads/Lynx-Installer-0.1.7-lin32.AppImage) | [Linux 64 Bit](https://ecc.network/downloads/Lynx-Installer-0.1.7-lin64.AppImage)
 
 
 ***
