@@ -8,6 +8,7 @@ https://ecc.network/
 * Common problems
   - [[Slow Syncing]]
   - [[Enabled staking and the coins didn't return]]
+  - [[Error sending ECC]]
 * [[FAQ]]
 
 
