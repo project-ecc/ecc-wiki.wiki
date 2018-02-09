@@ -9,6 +9,7 @@ https://ecc.network/
   - [[Slow Syncing]]
   - [[Enabled staking and the coins didn't return]]
   - [[Error sending ECC]]
+  - [[This app can't run on your PC error]]
 * [[FAQ]]
 
 
