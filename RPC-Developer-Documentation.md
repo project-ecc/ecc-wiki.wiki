@@ -1,0 +1,1 @@
+The ECC RPC documentation can be found here: https://github.com/project-ecc/eccoin/blob/master/doc/rpc.md 
