@@ -10,6 +10,7 @@ https://ecc.network/
   - [[Enabled staking and the coins didn't return]]
   - [[Error sending ECC]]
   - [[This app can't run on your PC error]]
+* [[RPC Developer Documentation]]
 * [[FAQ]]
 
 
