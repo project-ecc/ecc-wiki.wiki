@@ -9,7 +9,7 @@ Unzip the file you downloaded, stop the daemon if it is running and move the fil
 
 On Windows:
 
-`C:\Users\<USER>\AppData\Roaming\eccoin`
+`C:\Users\<USER>\AppData\Roaming\eccoin` or `%APPDATA%\eccoin`
 
 If you can't see an AppData folder then please go through [this](https://www.howtogeek.com/howto/windows-vista/show-hidden-files-and-folders-in-windows-vista/) tutorial to enable hidden folders. If you can't see a file named `eccoin` then create it in that directory.
 
@@ -17,7 +17,7 @@ If you can't see an AppData folder then please go through [this](https://www.how
 
 On Linux:
 
-`home\<USER>\.eccoin`
+`home/<USER>/.eccoin` or `~/.eccoin`
 
 If you can't see a `.eccoin` folder then go to the top menu-->View->Show hidden files.
 
