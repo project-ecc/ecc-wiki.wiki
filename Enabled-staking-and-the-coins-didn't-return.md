@@ -13,7 +13,7 @@ On Windows:
 
 On Linux:
 
-`home/<USER>/.eccoin` or `~\.eccoin`
+`home/<USER>/.eccoin` or `~/.eccoin`
 
 ***
 
