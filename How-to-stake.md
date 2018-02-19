@@ -9,13 +9,13 @@ After encrypting the wallet:
 ***
 On Windows:
 
-`C:\Users\<USER>\AppData\Roaming\eccoin`
+`C:\Users\<USER>\AppData\Roaming\eccoin` or `%APPDATA%\eccoin`
 
 ***
 
 On Linux:
 
-`home\<USER>\.eccoin`
+`home/<USER>/.eccoin` or `~/.eccoin`
 
 ***
 
