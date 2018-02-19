@@ -19,13 +19,13 @@ Now that you've done that you can backup your `wallet.dat` file, which is locate
 
 On Windows:
 
-`C:\<USER>\crist\AppData\Roaming\eccoin`
+`C:\<USER>\AppData\Roaming\eccoin` or `%APPDATA%\eccoin`
 
 ***
 
 On Linux:
 
-`home\<USER>\.eccoin`
+`home\<USER>\.eccoin` or `~/.eccoin`
 
 ***
 
