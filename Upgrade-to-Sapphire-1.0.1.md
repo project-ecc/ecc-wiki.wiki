@@ -1,4 +1,4 @@
-If you never installed Lynx or Sapphire on your computer or if you do not have this folder on your machine please disregard this and simply install Sapphire and run it:
+If you never installed Lynx or Sapphire on your computer or if you do not have this folder please disregard this and simply install Sapphire and run it:
 
 ***
 On Windows:
