@@ -1,0 +1,28 @@
+If you never installed Lynx or Sapphire on your computer or if you do not have this folder on your machine please disregard this and simply install Sapphire and run it:
+
+***
+On Windows:
+
+`C:\Users\<USER>\AppData\Roaming\eccoin` or `%APPDATA%\eccoin`
+
+***
+
+On Linux:
+
+`home/<USER>/eccoin`
+
+***
+
+On Mac
+
+`Library/Application Support/.eccoin-wallet`
+
+If you do have these folders and inside them, you have two folders called `blocks` and `chainstate` then you need to do one of the following things:
+
+**1) Resync from scratch**
+
+This means deleting every file inside this folder except your **wallet.dat**. The most straighforward approach. Launch Sapphire once you have done it.
+
+**2) Reindex**
+
+Open the config file in that directory named `eccoin.conf` with a text editor, add `reindex=1` to the bottom of it and save it. Then launch Sapphire. Once syncing reaches 100% you have to remove that line from the config file. Otherwise it will do it again.
