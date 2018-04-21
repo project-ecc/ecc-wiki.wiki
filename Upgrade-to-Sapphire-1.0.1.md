@@ -17,6 +17,8 @@ On Mac
 
 `Library/Application Support/.eccoin-wallet`
 
+***
+
 If you do have these folders and inside them, you have two folders called `blocks` and `chainstate` then you need to do one of the following things:
 
 **1) Resync from scratch**
