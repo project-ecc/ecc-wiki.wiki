@@ -33,4 +33,4 @@ Open the config file in that directory named `eccoin.conf` with a text editor, a
 
 Donwload link [here](https://drive.google.com/uc?id=1lJNcrJ5ry4Efbn6eDzGZCyo-itoQycZI&export=download)
 
-Instructions are inside the zip but all you need to do is delete everything inside the eccoin folder except your `wallet.dat` and unzip `bootstrap.dat` into that folder. Then launch Sapphire. This option is faster than syncing from scratch or reindexing.
+Instructions are inside the zip but all you need to do is delete everything inside the eccoin folder except your **wallet.dat** and unzip `bootstrap.dat` into that folder. Then launch Sapphire. This option is faster than syncing from scratch or reindexing.
