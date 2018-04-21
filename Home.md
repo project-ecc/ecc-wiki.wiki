@@ -12,7 +12,7 @@ https://ecc.network/
   - [[This app can't run on your PC error]]
 * [[RPC Developer Documentation]]
 * [[FAQ]]
-* [[Upgrade to Sapphire 1.0.1]]
+* [[Upgrade to Sapphire v1.0.1]]
 
 
 *This WIKI is still under construction*
