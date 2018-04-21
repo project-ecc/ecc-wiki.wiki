@@ -21,8 +21,8 @@ If you do have these folders and inside them, you have two folders called `block
 
 **1) Resync from scratch**
 
-This means deleting every file inside this folder except your **wallet.dat**. The most straighforward approach. Launch Sapphire once you have done it.
+This means deleting every file inside this folder except your **wallet.dat**. The most straightforward approach. Launch Sapphire once you have done it.
 
 **2) Reindex**
 
-Open the config file in that directory named `eccoin.conf` with a text editor, add `reindex=1` to the bottom of it and save it. Then launch Sapphire. Once syncing reaches 100% you have to remove that line from the config file. Otherwise it will do it again.
+Open the config file in that directory named `eccoin.conf` with a text editor, add `reindex=1` to the bottom of it and save it. Then launch Sapphire. Once syncing reaches 100% you have to remove that line from the config file. Otherwise, it will do it again.
