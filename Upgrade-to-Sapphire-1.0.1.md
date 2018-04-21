@@ -3,7 +3,7 @@ If you never installed Lynx or Sapphire on your computer or if you do not have t
 ***
 On Windows:
 
-`C:\Users\<USER>\AppData\Roaming\eccoin` or `%APPDATA%\eccoin`
+`C:\Users\<USER>\AppData\Roaming\eccoin`
 
 ***
 
