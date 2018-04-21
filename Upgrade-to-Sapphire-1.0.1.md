@@ -9,7 +9,7 @@ On Windows:
 
 On Linux:
 
-`home/<USER>/eccoin`
+`home/<USER>/.eccoin`
 
 ***
 
