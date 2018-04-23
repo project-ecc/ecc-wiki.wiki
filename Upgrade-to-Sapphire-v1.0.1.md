@@ -19,10 +19,4 @@ On Mac
 
 ***
 
-If you do have these folders, and if inside of them you have two folders called `blocks` and `chainstate`, then you need to do this:
-
-**Use bootstrap**
-
-Donwload link [here](https://drive.google.com/uc?id=1lJNcrJ5ry4Efbn6eDzGZCyo-itoQycZI&export=download)
-
-Instructions are inside the zip but all you need to do is delete everything inside the eccoin folder except your **wallet.dat** and unzip `bootstrap.dat` into that folder. Then launch Sapphire.
+If you do have this folder, delete everything inside the eccoin folder except your **wallet.dat** and launch Sapphire.
