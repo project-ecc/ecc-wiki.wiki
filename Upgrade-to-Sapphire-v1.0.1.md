@@ -20,3 +20,5 @@ On Mac
 ***
 
 If you do have this folder, delete everything inside the eccoin folder except your **wallet.dat** and launch Sapphire.
+
+Note: if you encounter an error deleting the files from the eccoin folder please make sure to stop the daemon first.
