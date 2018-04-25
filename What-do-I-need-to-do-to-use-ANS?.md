@@ -1,4 +1,4 @@
-On the 5th of May ANS will be enabled. Everyone needs to update their daemon to a minimum required version of 0.2.5.8. If you are running a lower version by 5th of May you will end up on your own fork and any coins you send out will be gone. 
+On the 5th of May ANS will be enabled. Everyone needs to update their daemon to a minimum required version of **0.2.5.8**. If you are running a lower version by 5th of May you will end up on your own fork and any coins you send out will be gone. 
 
 Currently Sapphire already ships with this minimum required version. If you are using Lynx make sure to update the daemon.
 
