@@ -12,7 +12,7 @@ https://ecc.network/
   - [[This app can't run on your PC error]]
 * [[RPC Developer Documentation]]
 * [[FAQ]]
-* [[Upgrade to Sapphire v1.0.1]]
+* [[What do I need to do to use ANS?]]
 
 
 *This WIKI is still under construction*
