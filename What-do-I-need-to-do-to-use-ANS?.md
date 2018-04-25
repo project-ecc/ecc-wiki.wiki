@@ -13,6 +13,10 @@ On Windows:
 
 `C:\Users\<USER>\AppData\Roaming\eccoin`
 
+If you can't find the folder `AppData` please type this in the search explorer or windows search bar: `%appdata%\eccoin`
+
+If you don't get any results that means you can skip this guide, install and run Sapphire.
+
 ***
 
 On Linux:
