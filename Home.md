@@ -13,6 +13,6 @@ https://ecc.network/
 * [[RPC Developer Documentation]]
 * [[FAQ]]
 * [[What do I need to do to use ANS?]]
-
+* [[How do I use ANS while Sapphire doesn't support it?]]
 
 *This WIKI is still under construction*
