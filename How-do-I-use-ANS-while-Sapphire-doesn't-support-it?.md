@@ -16,7 +16,7 @@ This command takes an existing address that you own and links it to the username
 
 We are looking into this and will fix it as soon as possible
 
-You need to unlock the wallet before being able to register an ANS address.
+You need to unlock the wallet before being able to register an ANS address:
 
 `walletpassphrase "password" "time to unlock for in seconds"`.
 
