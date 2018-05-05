@@ -24,7 +24,7 @@ This command takes an existing address and returns a username if the given addre
 
 This command takes a given username and returns an address if there is only one address with that username. Or multiple pairs of addresses and usernames (with their respective unique IDs) if there are multiple addresses with the same username. It also returns the expiration time of a given ANS address.
 
-> Example: `getansrecord ER1KyyBRvtxhVwdtjfp39ApzevpHLLUdER A` 
+> Example: `getansrecord test A` 
 
 ### Send ECC to ANS address
 
