@@ -10,6 +10,12 @@ This command takes an existing address that you own and links it to the username
 
 > Example: `registerans ER1KyyBRvtxhVwdtjfp39ApzevpHLLUdER test` 
 
+#### Possible error message:
+
+`there can only be 1 input for a payment for a service`
+
+We are looking into this and will fix it as soon as possible
+
 ### Lookup a given address to see if it's linked to a username
 
 `getansrecord "address" "PTR"`
