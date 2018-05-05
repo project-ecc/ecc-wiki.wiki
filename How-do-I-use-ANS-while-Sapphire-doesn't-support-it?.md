@@ -10,7 +10,7 @@ This command takes an existing address that you own and links it to the username
 
 > Example: `registerans "ER1KyyBRvtxhVwdtjfp39ApzevpHLLUdER" "test"` 
 
-### Lookup a given address to see if its linked to a username
+### Lookup a given address to see if it's linked to a username
 
 `getansrecord "address" "PTR"`
 
@@ -18,11 +18,11 @@ This command takes an existing address and returns a username if the given addre
 
 > Example: `getansrecord "ER1KyyBRvtxhVwdtjfp39ApzevpHLLUdER" "PTR"` 
 
-### Find what address a given username belongs to, if it does
+### Find what address a given username belongs to if it does
 
 `getansrecord "username" "A"`
 
-This command takes a given username and returns an address, if there is only one address with that username, or multiple pairs of addresses and usernames (with their respective unique IDs) if there are multiple addresses with the same username.
+This command takes a given username and returns an address if there is only one address with that username. Or multiple pairs of addresses and usernames (with their respective unique IDs) if there are multiple addresses with the same username.
 
 > Example: `getansrecord "ER1KyyBRvtxhVwdtjfp39ApzevpHLLUdER" "A"` 
 
@@ -30,6 +30,6 @@ This command takes a given username and returns an address, if there is only one
 
 `sendtoans "username" amount "code"`
 
-This commands enables users to send ECC directly to a username (assuming it is linked to an address). The cost of this transaction is the same as any other transaction that does not use ANS. Users do not pay more for making transactions using ANS. The parameter `code` is the ID of the username.
+This command enables users to send ECC directly to a username (assuming it is linked to an address). The cost of this transaction is the same as any other transaction that does not use ANS. Users do not pay more for making transactions using ANS. The parameter `code` is the ID of the username.
 
 > Example: `sendtoans "test" 1000 "1"`
