@@ -1,3 +1,5 @@
+**Please note this functionality is currently in beta testing.**
+
 The only way to use ANS while Sapphire does not support it is through Lynx, using the command line. Or through a regular non-windows terminal. 
 
 The available operations are:
